@@ -13,7 +13,7 @@ nbrVoyelles :=0
 i:integer=0
 
 BEGIN
-read phrase
+read str
     //test pour savoir si le phrases se termine par le .
     while (str [ i ] <> ".") DO
         longueur++;
